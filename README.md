@@ -26,7 +26,7 @@ Para evitar que a leitura de arquivos em `/proc` trave a renderização no termi
 
 ```bash
 # Clonar o repositório
-git clone [https://github.com/FelpohDutra/mini-htop.git](https://github.com/FelpohDutra/mini-htop.git)
+git clone https://github.com/FelpohDutra/mini-htop.git
 cd mini-htop
 
 # Compilar
