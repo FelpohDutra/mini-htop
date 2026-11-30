@@ -26,8 +26,8 @@ Para evitar que a leitura de arquivos em `/proc` trave a renderização no termi
 
 ```bash
 # Clonar o repositório
-git clone [https://github.com/seu-usuario/mini-htop-c.git](https://github.com/seu-usuario/mini-htop-c.git)
-cd mini-htop-c
+git clone [https://github.com/FelpohDutra/mini-htop.git](https://github.com/FelpohDutra/mini-htop.git)
+cd mini-htop
 
 # Compilar
 gcc mini_htop.c -o mini_htop -pthread
